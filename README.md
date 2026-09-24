@@ -1,6 +1,6 @@
 # Loan Collections & Recovery Analytics
 
-## Portfolio Project for Data Analyst Intern — Pallav Technologies
+
 
 This project simulates a fintech loan-collections operation. It analyzes loan,
 EMI, payment, customer and collection-agent data using SQL and prepares outputs
